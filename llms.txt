@@ -1,7 +1,6 @@
 # Eben Picture
 
-> Photographe : portraits, mariages, événements (concerts, conférences, ateliers, anniversaires), sport, immobilier et vues aériennes. Site en français, anglais et allemand.
+> Photographe : portraits, mariages, événements (concerts, conférences, ateliers, anniversaires), sport, immobilier et vues aériennes. Site en français et anglais.
 
 - [Accueil (FR)](https://ebenpicture.com/)
 - [Home (EN)](https://ebenpicture.com/en/)
-- [Startseite (DE)](https://ebenpicture.com/de/)
